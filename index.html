@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Buku Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Toko Buku Dickie Ramadhan</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Produk</a></li>
+        <li><a href="#">Kontak</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section id="produk">
+        <h2>Daftar Buku</h2>
+        <div class="container" id="productContainer"></div>
+    </section>
+
+    <section>
+        <h2>Form Pembelian</h2>
+        <form id="formPembelian">
+            <input type="text" id="nama" placeholder="Nama Lengkap" required>
+            <span class="error" id="errNama"></span>
+
+            <input type="email" id="email" placeholder="Email" required>
+            <span class="error" id="errEmail"></span>
+
+            <input type="number" id="jumlah" placeholder="Jumlah Total Buku" required min="1">
+            <span class="error" id="errJumlah"></span>
+
+            <div class="buku-pilihan">
+                <p class="label-pilihan">Pilih Buku (boleh lebih dari 1):</p>
+                <div id="checkboxBuku"></div>
+                <span class="error" id="errBuku"></span>
+            </div>
+
+            <div class="metode-bayar">
+                <p class="label-pilihan">Metode Pembayaran:</p>
+                <label class="radio-label">
+                    <input type="radio" name="bayar" value="Transfer"> Transfer Bank
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="bayar" value="COD"> COD (Bayar di Tempat)
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="bayar" value="Dompet Digital"> Dompet Digital
+                </label>
+            </div>
+
+            <label class="setuju-label">
+                <input type="checkbox" id="setuju"> Saya setuju dengan syarat dan ketentuan
+            </label>
+            <span class="error" id="errSetuju"></span>
+
+            <button type="submit">Beli Sekarang</button>
+        </form>
+
+        <div id="ringkasanPembelian" class="ringkasan" style="display:none;"></div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Toko Buku Dickie Ramadhan</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
